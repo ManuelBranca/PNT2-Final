@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #020617;  
+  --foreground: #e5e7eb;   
+  --card-bg: #020617;
+  --card-border: #1f2937;
+  --accent: #38bdf8;
+  --accent-strong: #0ea5e9;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #f3f4f6;
+    --foreground: #111827;
+    --card-bg: #ffffff;
+    --card-border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-strong: #1d4ed8;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: radial-gradient(circle at top, #020617 0, #020617 40%, #020617 100%);
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center font-semibold rounded-full px-4 py-2 transition;
+    background-color: var(--accent);
+    color: #0b1120;
+  }
+
+  .btn:hover {
+    background-color: var(--accent-strong);
+  }
+}
+
+.sales-list li {
+  margin-bottom: 24px;
+}
+
+.sales-list li:last-child {
+  margin-bottom: 0;
+}
